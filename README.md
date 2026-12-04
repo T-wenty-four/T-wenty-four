@@ -4,7 +4,7 @@ Wip
 
 Something byi just let you know : 
  
- " MY ENGLISH REALLY BAD !
+ " MY ENGLISH IS REALLY BAD . Eng / Vie only yay ok
   ⠀
    
  " Im easy to get tired mentally exhausted / feeling unwell , also had moodswing / anger issue / jealous issue
