@@ -1,4 +1,7 @@
 Wip
+⠀⠀⠀⠀⠀
+
+Only Frox , Groggy dni ok bye
 
 <img width="250" height="350" alt="image" src="https://github.com/user-attachments/assets/f8638a58-fbd6-47c9-ad55-2e480a5541ea" />
 
