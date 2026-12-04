@@ -4,8 +4,12 @@ Wip
 
 Something byi just let you know : 
  
- " MY ENGLISH REALLY BAD !⠀
+ " MY ENGLISH REALLY BAD !
+  ⠀
  " Im easy to get tired mentally exhausted / feeling unwell , also had moodswing / anger issue / jealous issue
+  
  " Im kinda sensitive , especially tough time so iwcuf 
+ 
  " I dont talk much = I dont wanna / Im busy ok , w2i always pref
+  
  " I wont be the one to initiate if I dont want to
