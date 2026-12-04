@@ -6,6 +6,7 @@ Something byi just let you know :
  
  " MY ENGLISH REALLY BAD !
   ⠀
+   
  " Im easy to get tired mentally exhausted / feeling unwell , also had moodswing / anger issue / jealous issue
   
  " Im kinda sensitive , especially tough time so iwcuf 
