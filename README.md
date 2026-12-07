@@ -20,9 +20,6 @@ Something byi just let you know :
  " Mainly SafeSev 1 , sometimes in SafeSev 2 or VietnameseSev
 ⠀⠀⠀⠀⠀
 
- " Im easy to get tired mentally exhausted / feeling unwell , also had moodswing / anger issue / jealous issue
-⠀⠀⠀⠀⠀
-
  " I wont be the one to initiate if I dont want to
 ⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀
