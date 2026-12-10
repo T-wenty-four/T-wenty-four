@@ -15,7 +15,7 @@ Something byi just let you know :
  " MY ENGLISH IS REALLY BAD . Eng / Vie only yay ok
 ⠀⠀⠀⠀⠀
 
- " Cud + Hug always welcome depend on pony's name ⠀! ⠀But I will nv most the time unless with friend (or not if busy)
+ " Cud + Hug always unless dni / dni___ ⠀! ⠀nv most the time unless Im free ; bmf is ok idm
 ⠀⠀⠀⠀⠀
 
  " I dont talk much = I dont wanna / Im busy ok , w2i always pref
