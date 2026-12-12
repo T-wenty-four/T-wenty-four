@@ -7,7 +7,8 @@ Always prefer Frox > Groggy
 @pony-town-nominations 's PT Grox wowie
 ⠀⠀⠀⠀⠀
 
-<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/f745ca65-a829-4a96-98f5-f54c86c70c42" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/cfdeb6ee-0641-409c-af58-2ec635d82a32" />
+
 
 
 
