@@ -7,7 +7,7 @@ Always prefer Frox > Groggy
 ⠀⠀
 ⠀⠀⠀⠀⠀
 
-Bro fukc wdym this is all I had from @pony-town-nominations
+Bro fukc wdym this is all I had, from @pony-town-nominations ily
 
 <img width="300" height="50" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
 
