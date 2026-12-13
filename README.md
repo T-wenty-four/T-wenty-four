@@ -3,12 +3,13 @@ Wip , will upd in 200 years
 
 Always prefer Frox > Groggy
 ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀
+⠀⠀⠀<img width="1199" height="185" alt="image" src="https://github.com/user-attachments/assets/a2a55999-e9e8-4423-8703-581b3cf57606" />
+⠀⠀
 ⠀⠀⠀⠀⠀
 
 Bro fukc wdym this is all I had from @pony-town-nominations
 
-<img width="274" height="46" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
+<img width="300" height="50" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
 
 ⠀⠀⠀⠀⠀
 
