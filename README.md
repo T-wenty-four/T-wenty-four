@@ -3,8 +3,9 @@ Wip , will upd in 200 years
 
 Always prefer Frox > Groggy
 ⠀⠀⠀⠀⠀
+Fuck bro wdym this is all I had
+<img width="274" height="46" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
 
-@pony-town-nominations 's PT Grox wowie
 ⠀⠀⠀⠀⠀
 
 <img width="350" height="470" alt="image" src="https://github.com/user-attachments/assets/e47847dc-40c4-42c3-bf94-e3361d41a3fe" />
