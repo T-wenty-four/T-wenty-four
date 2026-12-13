@@ -3,7 +3,8 @@ Wip , will upd in 200 years
 
 Always prefer Frox > Groggy
 ⠀⠀⠀⠀⠀
-Fuck bro wdym this is all I had
+
+Bro fukc wdym this is all I had
 <img width="274" height="46" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
 
 ⠀⠀⠀⠀⠀
