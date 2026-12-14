@@ -31,7 +31,7 @@ Something byi just let you know :
  " I dont talk much = I dont wanna / Im busy , w2i always pref
 ⠀⠀⠀⠀⠀
 
- " Mainly SafeSev 1 (mcyt hill/party) , sometimes in SafeSev 2 or VietnameseSev (below spawn/random)
+ " Mainly SafeSev 1 (mcyt hill) , sometimes in SafeSev 2 or VietnameseSev (below spawn)
 ⠀⠀⠀⠀⠀
 
  " I wont be the one to initiate if I dont want to
