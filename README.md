@@ -1,7 +1,6 @@
 Wip , will upd in 200 years
 ⠀⠀⠀⠀⠀
 
-Always prefer Frox > Groggy
 ⠀⠀⠀⠀
 ⠀⠀⠀<img width="1199" height="155" alt="image" src="https://github.com/user-attachments/assets/a2a55999-e9e8-4423-8703-581b3cf57606" />
 ⠀⠀
