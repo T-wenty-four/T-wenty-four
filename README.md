@@ -22,7 +22,7 @@ my art bye
 
 Something byi just let you know : 
  
- " MY ENGLISH IS NOT MY FIRST LANGUAGE . Eng / Vie !
+ " ENGLISH IS NOT MY FIRST LANGUAGE . Eng / Vie !
 ⠀⠀⠀⠀⠀
 
  " Cud + Hug always unless dni / dni___ ⠀! ⠀nv most the time unless Im free ; bmf is ok idm
