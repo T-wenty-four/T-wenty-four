@@ -2,7 +2,7 @@ Wip , will upd in 200 years
 ⠀⠀⠀⠀⠀
 
 Always prefer Frox > Groggy
-⠀⠀⠀⠀⠀my art ok bye
+⠀⠀⠀⠀
 ⠀⠀⠀<img width="1199" height="155" alt="image" src="https://github.com/user-attachments/assets/a2a55999-e9e8-4423-8703-581b3cf57606" />
 ⠀⠀
 ⠀⠀⠀⠀⠀
@@ -13,7 +13,7 @@ Thank you guys ily 💙
 <img width="450" height="50" alt="image" src="https://github.com/user-attachments/assets/90f92f6a-06b0-4f5d-93d1-0d88b391f3c8" />
 
 ⠀⠀⠀⠀⠀
-
+my art bye
 <img width="350" height="470" alt="image" src="https://github.com/user-attachments/assets/e47847dc-40c4-42c3-bf94-e3361d41a3fe" />
 
 
