@@ -12,10 +12,7 @@ Some rewards thank you sm guys ily 💙
 <img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/90f92f6a-06b0-4f5d-93d1-0d88b391f3c8" />
 
 ⠀⠀⠀⠀⠀
-⠀⠀⠀⠀⠀
-my art bye⠀⠀⠀⠀⠀
-
-<img width="350" height="470" alt="image" src="https://github.com/user-attachments/assets/e47847dc-40c4-42c3-bf94-e3361d41a3fe" />
+my art bye⠀⠀⠀⠀⠀⠀⠀⠀⠀   <img width="350" height="470" alt="image" src="https://github.com/user-attachments/assets/e47847dc-40c4-42c3-bf94-e3361d41a3fe" />
 
 
 
