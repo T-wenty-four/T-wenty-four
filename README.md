@@ -2,7 +2,7 @@ Wip , will upd in 200 years
 ⠀⠀⠀⠀⠀
 
 Always prefer Frox > Groggy
-⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀my art ok bye
 ⠀⠀⠀<img width="1199" height="155" alt="image" src="https://github.com/user-attachments/assets/a2a55999-e9e8-4423-8703-581b3cf57606" />
 ⠀⠀
 ⠀⠀⠀⠀⠀
@@ -22,7 +22,7 @@ Thank you guys ily 💙
 
 Something byi just let you know : 
  
- " MY ENGLISH IS REALLY BAD . Eng / Vie only yay ok
+ " MY ENGLISH IS NOT MY FIRST LANGUAGE . Eng / Vie !
 ⠀⠀⠀⠀⠀
 
  " Cud + Hug always unless dni / dni___ ⠀! ⠀nv most the time unless Im free ; bmf is ok idm
