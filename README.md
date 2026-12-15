@@ -40,7 +40,7 @@ Something byi just let you know :
 ⠀⠀⠀⠀
 ⠀⠀⠀⠀
 
- <img width="700" height="200" alt="image" src="https://github.com/user-attachments/assets/3dfa2dd8-f73c-479b-92d6-a1fd309287bc" />
+ <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/3dfa2dd8-f73c-479b-92d6-a1fd309287bc" />
 
 ⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀
