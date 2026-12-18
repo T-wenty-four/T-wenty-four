@@ -13,7 +13,7 @@ Some rewards thank you sm guys ily 💙
 <img width="500" height="75" alt="image" src="https://github.com/user-attachments/assets/724a29d7-bc63-4e3b-9814-45ea3c7e8ff1" />
 
 
-⠀⠀⠀⠀my lovely Frox art hello⠀⠀<img width="350" height="470" alt="image" src="https://github.com/user-attachments/assets/e47847dc-40c4-42c3-bf94-e3361d41a3fe" />
+<img width="726" height="498" alt="image" src="https://github.com/user-attachments/assets/0b94d493-1cfe-42a0-b49a-3a3d11993ae3" />
 
 
 
