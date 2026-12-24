@@ -6,7 +6,8 @@ Wip , will upd in 200 years
 ⠀⠀
 ⠀⠀⠀⠀⠀
 
-💙 ; Some of them is not pt but thats ok
+💙 ; $${\color{A0C3D2} Some of them is not pt but thats ok}$$
+
 
 <img width="300" height="50" alt="image" src="https://github.com/user-attachments/assets/9031f21e-a653-4853-9510-c80fcb7d7138" />
 <img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/90f92f6a-06b0-4f5d-93d1-0d88b391f3c8" />
