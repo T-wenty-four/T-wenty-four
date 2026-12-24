@@ -13,6 +13,8 @@ Wip , will upd in 200 years
 <img width="500" height="50" alt="image" src="https://github.com/user-attachments/assets/90f92f6a-06b0-4f5d-93d1-0d88b391f3c8" />
 <img width="400" height="65" alt="image" src="https://github.com/user-attachments/assets/724a29d7-bc63-4e3b-9814-45ea3c7e8ff1" />
 <img width="600" height="35" alt="image" src="https://github.com/user-attachments/assets/b927a31d-0b20-4d3d-8869-82f98253b289" />
+<img width="316" height="41" alt="image" src="https://github.com/user-attachments/assets/c8bd7c20-450a-495a-bebd-02fd554dda4d" />
+
 
 ⠀⠀
 ⠀⠀⠀⠀⠀,,
