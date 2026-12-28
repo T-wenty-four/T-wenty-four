@@ -1,6 +1,6 @@
 ⠀⠀⠀⠀⠀
 <p align="center">
- <img src="https://komarev.com/ghpvc/?username=T-wenty-four&label=ᴍᴇᴏᴡᴇʀꜱ,(=^･^=)&color=A7D8E8&style=flat" />
+ <img src="https://komarev.com/ghpvc/?username=T-wenty-four&label=ᴍᴇᴏᴡᴇʀꜱ,^( ^ω^ )^&color=A7D8E8&style=flat" />
 
 </p>
 ⠀⠀⠀⠀
