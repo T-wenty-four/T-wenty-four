@@ -1,6 +1,7 @@
-Wip , will upd in 200 years
 ⠀⠀⠀⠀⠀
-
+<p align="center">
+![](https://komarev.com/ghpvc/?username=Hav0cDu0&label=Meowers&color=A7D8E8&style=flat)
+</p>
 ⠀⠀⠀⠀
 ⠀⠀⠀<img width="1199" height="155" alt="image" src="https://github.com/user-attachments/assets/a2a55999-e9e8-4423-8703-581b3cf57606" />
 ⠀⠀
